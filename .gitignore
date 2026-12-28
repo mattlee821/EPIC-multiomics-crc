@@ -1,0 +1,36 @@
+# Git tracks only .gitignore, README.md, example.env, and src/
+/*
+!/.gitignore
+!/README.md
+!/example.env
+!/src/
+
+# Never commit environment files or secrets, even inside src/
+.env
+.env.*
+
+# Never commit data or tabular/binary outputs, even inside src/
+*.sas7bdat
+*.sas7bcat
+*.[rR][dD][sS]
+*.[rR][dD]ata
+*.[rR][dD][aA]
+*.adat
+*.parquet
+*.feather
+*.dta
+*.sav
+*.fst
+*.qs
+*.bgen
+*.pgen
+*.bed
+*.vcf
+*.vcf.gz
+*.h5
+*.csv
+*.tsv
+
+.DS_Store
+._*
+.Rhistory
